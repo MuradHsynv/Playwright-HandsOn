@@ -1,5 +1,5 @@
 import { test, expect } from '../fixtures.js';
-import formData from '../data/formData.json';
+import formData from '../data/formData.json' with { type: 'json' };
 
 test.describe('SauceDemo UI Testing', () => {
 
